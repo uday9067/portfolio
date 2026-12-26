@@ -45,7 +45,7 @@ export default function Navbar() {
           <div className="hidden md:block">
             <a 
               href="/resume/Uday_Suryavanshi_Resume.pdf" 
-              download="Uday_Suryavanshi_Resume.pdf"
+              download="resume.pdf"
               className="px-5 py-2.5 rounded-xl bg-blue-500/5 hover:bg-blue-600/10 border border-blue-500/25 hover:border-blue-500/50 text-blue-400 hover:text-blue-300 transition-all font-bold text-xs flex items-center gap-2"
             >
               <Download className="w-3.5 h-3.5" />
